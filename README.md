@@ -1,6 +1,6 @@
 # Hi, I'm Nickson 👋
 
-### I build apps across different domains, such as agriculture, parenting, music. Every project is shaped by real user interviews and refined through testing.
+### I build apps across different domains, such as agriculture, parenting, productivity, and music. Every project is shaped by real user interviews and refined through testing.
 
 <sub>Currently at **Apple Developer Academy @ BINUS, Tangerang**.</sub>
 
