@@ -15,11 +15,11 @@ Outside of code, tutoring children, collaborating at Bina Nusantara Computer Clu
 ### NIOT — A focus-first productivity planner built to help users turn intentions into realistic daily schedules.
 App Store Link: https://apps.apple.com/app/id6830220066
 
-**How it works**: Users capture tasks by typing, speaking, or sharing from Notes/Photos. An on-device AI model parses the input into tasks, an auto-scheduler fits them around existing events, and focus sessions block distractions via Screen Time with Lock Screen Live Activities.
+* **How it works**: Users capture tasks by typing, speaking, or sharing from Notes/Photos. An on-device AI model parses the input into tasks, an auto-scheduler fits them around existing events, and focus sessions block distractions via Screen Time with Lock Screen Live Activities.
 
-**Serverless reminder sync**: Instead of running a backend push server, task edits sync through the user's iCloud. A CloudKit push wakes a Notification Service Extension on other devices—even when the app is closed—to fetch the update and reschedule local notifications. This keeps infrastructure costs at zero and ensures user data never leaves their private iCloud.
+* **Serverless reminder sync**: Instead of running a backend push server, task edits sync through the user's iCloud. A CloudKit push wakes a Notification Service Extension on other devices—even when the app is closed—to fetch the update and reschedule local notifications. This keeps infrastructure costs at zero and ensures user data never leaves their private iCloud.
 
-**Validation**: Piloted with 5 ADHD-diagnosed users, reviewed by 2 ADHD-focused psychologists, and showcased at a 2-day exhibition with 700+ attendees.
+* **Validation**: Piloted with 5 ADHD-diagnosed users, reviewed by 2 ADHD-focused psychologists, and showcased at a 2-day exhibition with 700+ attendees.
 
 ### iMango — An IoT device connected to an iPad app to help BIKI monitor and track shipment temperature, humidity, shock, and location in real-time to reduce fruit damage that leads to food waste.
 Demo Video: https://drive.google.com/file/d/1BTpN_70cBYPElW0d5DlohhrA-Lvs805d/view?usp=sharing
