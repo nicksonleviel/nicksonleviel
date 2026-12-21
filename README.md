@@ -3,8 +3,9 @@
 ### I build intuitive, accessible apps across industries, from music to agriculture. The different industries trained my critical thinking skills. Every project is shaped and refined through iterations of real user interviews and testing.
 Outside of code, tutoring children, collaborating at Bina Nusantara Computer Club, and pioneering a SH1NE GKY Mangga Besar youth service across generations have taught me adaptability and the ability bridge communication gaps and move diverse teams toward a shared goal.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nickson-leviel-hermawan/)
+[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=flat&logo=linkedin-white&logoColor=white)](https://www.linkedin.com/in/nickson-leviel-hermawan/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:nicksonleviel9@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=googlechrome&logoColor=white)](https://nicksonleviel.vercel.app)
 
 ---
 
