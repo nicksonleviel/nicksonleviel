@@ -1,63 +1,56 @@
 # Hi, I'm Nickson 👋
 
-### I build intuitive and accessible apps across industries, ranging from music to agriculture.
-
-Every project I work on is shaped and refined through iterations of real user interviews and testing. Outside of code, tutoring children, collaborating at Bina Nusantara Computer Club, and pioneering a SH1NE GKY Mangga Besar youth service across generations have taught me adaptability and the ability to bridge communication gaps and move diverse teams toward a shared goal.
+I care about building reliable software grounded in real-world constraints—from production cloud backends and serverless mobile sync to edge-filtered hardware telemetry. Outside of code, tutoring children, collaborating at Bina Nusantara Computer Club (BNCC), and co-founding the SH1NE youth community at GKY Mangga Besar have shaped how I communicate across teams and ship toward shared goals.
 
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=flat&logo=linkedin-white&logoColor=white)](https://www.linkedin.com/in/nickson-leviel-hermawan/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:nicksonleviel9@gmail.com)
 [![Portfolio](https://custom-icon-badges.demolab.com/badge/Portfolio-000000?style=flat&logo=globe&logoColor=white)](https://nicksonleviel.vercel.app)
 [![Resume](https://custom-icon-badges.demolab.com/badge/Resume-2EA44F?style=flat&logo=file&logoColor=white)](https://nicksonleviel.vercel.app/cv)
 
----
-
 ## Selected Projects
 
-### NIOT — Focus-first productivity planner for realistic daily schedules
-[App Store](https://apps.apple.com/app/id6830220066)
+### Internal Order Management System — Internal full-stack platform for supply-chain billing
+*Private / Internal Deployment* · [Case Study](https://nicksonleviel.vercel.app/projects/internal-order-management-system)
 
-- **How it works:** Users capture tasks by typing, speaking, or sharing from Notes/Photos. An on-device AI model parses the input into tasks, an auto-scheduler fits them around existing events, and focus sessions block distractions via Screen Time with Lock Screen Live Activities.
-- **Serverless reminder sync:** Instead of running a backend push server, task edits sync through the user's iCloud. A CloudKit push wakes a Notification Service Extension on other devices—even when the app is closed—to fetch the update and reschedule local notifications. This keeps infrastructure costs at zero and ensures user data never leaves their private iCloud.
-- **Validation:** Piloted with 5 ADHD-diagnosed users, reviewed by 2 ADHD-focused psychologists, and showcased at a 2-day exhibition with 700+ attendees.
+- **How it works:** Automates an end-to-end order-to-billing lifecycle—from customer purchase orders and monthly tonnage quota tracking to delivery notes, supplier Excel reconciliation, and Indonesian tax invoicing (PPN/DPP).
+- **Transactional & document pipeline:** Built with Next.js, Go (`chi`) on Cloud Run, and Firestore with server-only security rules and transactional counters. Parses messy supplier Excel recaps (`excelize`) to flag weight/plate discrepancies, converts workbooks to PDF via headless LibreOffice, and auto-closes month-end quotas via Cloud Scheduler.
+- **Scope:** Production internal tool with RBAC, per-request CSP nonces, immutable audit logs, and Cloud Monitoring uptime alerts.
 
-### iMango — Real-time IoT monitoring for mango shipments
-[Demo Video](https://drive.google.com/file/d/1BTpN_70cBYPElW0d5DlohhrA-Lvs805d/view?usp=sharing)
+### NIOT — Focus-first iOS productivity planner
+[App Store](https://apps.apple.com/app/id6830220066) · [Case Study](https://nicksonleviel.vercel.app/projects/niot)
 
-- **How it works:** Fruit shipments in Indonesia often arrive damaged with no record of when, where, or how it happened. We built an IoT sensor device paired with an iPad dashboard for BIKI that tracks temperature, humidity, shock, and location in transit to reduce food waste.
-- **Edge-filtered telemetry:** Continuous cloud streaming drains power and bandwidth, so the device evaluates sensor readings locally first. It publishes over MQTT only on a periodic heartbeat or when a threshold is breached—cutting transmission overhead while still catching damage events immediately.
-- **Validation:** Showcased to 20+ industry experts, academics, practitioners, and stakeholders.
+- **How it works:** Users capture tasks by typing, speaking, or sharing from Notes/Photos. Tasks are scheduled around existing events, and focus sessions block distractions via Screen Time with Lock Screen and Dynamic Island Live Activities.
+- **Serverless reminder sync:** Built zero-cost cross-device sync using CloudKit and a Notification Service Extension that wakes in the background to fetch updates and reschedule local notifications—keeping all user data inside private iCloud.
+- **Validation:** Reached **#1 in Paid Productivity Apps** on the App Store; piloted with 5 ADHD-diagnosed users, reviewed by 2 psychologists, and exhibited to 700+ attendees.
 
-### Tale Me! — Zero-setup iPad storytelling app for parents and preschoolers
+### iMango — Real-time IoT monitoring for fruit shipments
+[Demo Video](https://drive.google.com/file/d/1BTpN_70cBYPElW0d5DlohhrA-Lvs805d/view?usp=sharing) · [Case Study](https://nicksonleviel.vercel.app/projects/imango)
 
-- **How it works:** Working parents often lack the energy after a long day to prepare engaging playtime. The app starts a guided storytelling session in one tap and records the conversation into an on-device story history.
-- **Curated & private by design:** Instead of generating prompts with a live model, the app pulls from a curated prompt bank—giving instant zero-latency responses and strict age-appropriateness for 4–7 year olds. All audio stays strictly on-device so a child's voice never leaves the iPad.
-- **Validation:** Piloted with 4 families, with post-production feedback from 2 domain experts.
+- **How it works:** An Embedded Swift IoT sensor paired with a Vapor backend and iPad dashboard built for BIKI to track temperature, humidity, shock, and GPS location of fruit shipments in transit.
+- **Edge-filtered telemetry:** Evaluates sensor readings locally on the device and publishes over MQTT only on periodic heartbeats or threshold breaches—cutting battery and bandwidth overhead while catching damage events immediately.
+- **Validation:** Built from concept to working hardware-to-iPad prototype in under 1 month; showcased to 20+ industry experts, academics, and stakeholders.
 
-### Bach Studio — Melody-matching reference tool for beginner composers
-[GitHub Repo](https://github.com/GabriellaErlinda/StudioBach)
+### Bach Studio (v2) — Modular iOS melody-matching tool for composers
+[GitHub Repo (v2)](https://github.com/GabriellaErlinda/StudioBach/tree/c6-nickson) · [Original Team Repo](https://github.com/GabriellaErlinda/StudioBach)
 
-- **How it works:** Research into what separates beginner and experienced composers showed that veterans rely on relevant external references to develop an initial idea. The app takes a user's recorded melody and matches it against an existing song bank.
-- **Timestamped matching:** Rather than generating references live or returning a full track, the app matches against a curated library for fast, reliable results and jumps playback directly to the exact timestamp of the melodic similarity—eliminating manual scrubbing.
-- **Validation:** Piloted with 3 beginner composers, plus feedback from 3 domain experts.
-
----
+- **How it works:** Records a user's melody, uploads it via `multipart/form-data` against a curated song bank, and jumps playback directly to the timestamp of melodic similarity.
+- **Modular refactor & compatibility:** Refactored the initial team prototype into isolated modules with automated tests, decoupled `AVFoundation`/`URLSession` audio upload services, and built a compatibility layer supporting iOS 17–26.
+- **Validation:** Piloted with 3 beginner composers with feedback from 3 music domain experts.
 
 ## Stack
 
-![Swift](https://img.shields.io/badge/Swift-F05138?style=flat&logo=swift&logoColor=white)
-![SwiftUI](https://img.shields.io/badge/SwiftUI-0066CC?style=flat&logo=swift&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![C/C++](https://img.shields.io/badge/C%2FC++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat&logo=swift&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-0066CC?style=flat&logo=swift&logoColor=white)
 ![Vapor](https://img.shields.io/badge/Vapor-2B2B2B?style=flat&logo=swift&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat&logo=firebase&logoColor=white)
 ![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat&logo=mqtt&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
----
+Thanks for stopping by. Always happy to talk about any of these projects.
 
-<sub>Thanks for stopping by. Always happy to talk about any of these projects.</sub>
-
-All the best,
+All the best,  
 Nickson Leviel Hermawan
