@@ -58,3 +58,6 @@ Every project I work on is shaped and refined through iterations of real user in
 ---
 
 <sub>Thanks for stopping by. Always happy to talk about any of these projects.</sub>
+
+All the best,
+Nickson Leviel Hermawan
