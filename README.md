@@ -44,7 +44,7 @@ I care about building reliable software grounded in real-world constraints—fro
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat&logo=swift&logoColor=white)
 ![SwiftUI](https://img.shields.io/badge/SwiftUI-0066CC?style=flat&logo=swift&logoColor=white)
-![Vapor](https://img.shields.io/badge/Vapor-2B2B2C?style=flat&logo=swift&logoColor=white)
+![Vapor](https://img.shields.io/static/v1?message=Vapor&color=2B2B2B&logo=swift&logoColor=white&style=flat)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat&logo=firebase&logoColor=white)
 ![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat&logo=mqtt&logoColor=white)
