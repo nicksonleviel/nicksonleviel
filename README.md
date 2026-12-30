@@ -31,7 +31,7 @@ I care about building reliable software grounded in real-world constraints—fro
 - **Validation:** Built from concept to working hardware-to-iPad prototype in under 1 month; showcased to 20+ industry experts, academics, and stakeholders.
 
 ### Bach Studio (v2) — Modular iOS melody-matching tool for composers
-[GitHub Repo (v2)](https://github.com/GabriellaErlinda/StudioBach/tree/c6-nickson) · [Original Team Repo](https://github.com/GabriellaErlinda/StudioBach)
+[GitHub Repo (v2)](https://github.com/nicksonleviel/BachStudio_V2) · [Original Team Repo](https://github.com/GabriellaErlinda/StudioBach · [Case Study](https://nicksonleviel.vercel.app/projects/bach-studio-v2)
 
 - **How it works:** Records a user's melody, uploads it via `multipart/form-data` against a curated song bank, and jumps playback directly to the timestamp of melodic similarity.
 - **Modular refactor & compatibility:** Refactored the initial team prototype into isolated modules with automated tests, decoupled `AVFoundation`/`URLSession` audio upload services, and built a compatibility layer supporting iOS 17–26.
